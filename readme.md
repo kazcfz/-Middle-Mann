@@ -24,7 +24,8 @@
 # ADD-ONS
 [Team Colored X hitmaker](https://gamebanana.com/mods/431361)
 
-# [GAMEBANANA](https://gamebanana.com/mods/445578) [GITHUB](https://github.com/MintyJank/-Middle-Mann)
+  - # [GAMEBANANA](https://gamebanana.com/mods/445578)
+  - # [GITHUB](https://github.com/MintyJank/-Middle-Mann)
 
 
 # Screenshots 
