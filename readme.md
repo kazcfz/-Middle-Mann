@@ -11,7 +11,7 @@
 # Features Include
 - Health, ammo, and more moved closer to the middle of the screen
 - Vanilla TF2 visuals
-- Increased readability during intense fights
+- Increased readability for intense fights
 - Supports all resolutions (including 4:3, 16:9, 16:10, etc.)
 
 # Install Instructions
@@ -33,5 +33,5 @@
 ![image](https://github.com/MintyJank/-Middle-Mann/assets/41777800/361560a3-98b3-42e5-8941-e47d02597fe1)
 ![image](https://github.com/MintyJank/-Middle-Mann/assets/41777800/9edb8978-59e9-463b-ad2d-73fb77e63144)
 
-[See more screen shots here](https://imgur.com/a/B1572CO)
+[**See more screen shots here**](https://imgur.com/a/B1572CO)
 
