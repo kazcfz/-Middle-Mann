@@ -431,7 +431,8 @@
 		"fieldName"						"HudDeathNotice"
 		"visible"						"1"
 		"enabled"						"1"
-		"xpos"							"c-210"
+		//"xpos"							"c-210"
+						"xpos"	 "r640"	[$WIN32]
 		"ypos"							"23"
 		"wide"							"628"
 		"tall"							"468"
@@ -1343,8 +1344,8 @@
 	{
 		"ControlName"				"CCurrencyStatusPanel"
 		"fieldName"					"CurrencyStatusPanel"
-		"xpos"						"0"
-		"ypos"						"r100"
+		"xpos"						"c-319"
+		"ypos"						"r103"
 		"wide"						"100"
 		"tall"						"100"
 		"xpos_minmode"				"65"
