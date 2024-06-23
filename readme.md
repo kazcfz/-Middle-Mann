@@ -23,6 +23,7 @@
 
 # ADD-ONS
 - [Team Colored X hitmaker](https://gamebanana.com/mods/460476)
+- [Dyslexic Crosshair](https://github.com/MintyJank/-Dyselxic-Crosshair)
 
 # LINKS
 - [GAMEBANANA](https://gamebanana.com/mods/445578)
